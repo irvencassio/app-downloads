@@ -2,7 +2,7 @@
   "beta": {
     "build": 4,
     "minimumSystemVersion": "14.0",
-    "notes": "Video on/off switch, sortable columns, editable track details, saved equalizer presets, and stable/beta updates.\n\n**Requires** macOS 14 or later, Apple silicon.\n\nDeveloper ID signed and notarized by Apple.\n\n| | |\n|---|---|\n| Version | 1.1.0 (4) |\n| Bundle | `com.irvcassio.jukebox` |\n| Size | 1.2M |\n| SHA-256 | `2772e4e8365b91217968cec9451685f0946b65b50a5197af8d9569c429b70ff7` |\n",
+    "notes": "Video on/off switch, sortable columns, editable track details, saved equalizer presets, and stable/beta updates.",
     "publishedAt": "2026-09-03T15:58:45Z",
     "sha256": "2772e4e8365b91217968cec9451685f0946b65b50a5197af8d9569c429b70ff7",
     "size": 1280814,
@@ -13,7 +13,7 @@
   "stable": {
     "build": 4,
     "minimumSystemVersion": "14.0",
-    "notes": "Video on/off switch, sortable columns, editable track details, saved equalizer presets, and stable/beta updates.\n\n**Requires** macOS 14 or later, Apple silicon.\n\nDeveloper ID signed and notarized by Apple.\n\n| | |\n|---|---|\n| Version | 1.1.0 (4) |\n| Bundle | `com.irvcassio.jukebox` |\n| Size | 1.2M |\n| SHA-256 | `2772e4e8365b91217968cec9451685f0946b65b50a5197af8d9569c429b70ff7` |\n",
+    "notes": "Video on/off switch, sortable columns, editable track details, saved equalizer presets, and stable/beta updates.",
     "publishedAt": "2026-09-03T15:58:45Z",
     "sha256": "2772e4e8365b91217968cec9451685f0946b65b50a5197af8d9569c429b70ff7",
     "size": 1280814,
